@@ -536,6 +536,15 @@ table.rubric td:first-child { width: 74px; white-space: nowrap; padding-right: 1
 table.rubric th:nth-child(2), table.rubric td:nth-child(2) { width: 27%; }
 table.rubric th:nth-child(3), table.rubric td:nth-child(3) { width: 27%; }
 
+/* 镜表：镜号列固定且不折行，避免两位数竖排 */
+table.shot { table-layout: fixed; }
+table.shot th:first-child,
+table.shot td:first-child { width: 42px; white-space: nowrap; }
+table.shot-edit th:nth-child(2),
+table.shot-edit td:nth-child(2) { width: 38px; white-space: nowrap; }
+table.shot-stage th:nth-child(2),
+table.shot-stage td:nth-child(2) { width: 21%; }
+
 /* 上下篇 */
 .pager {
   display: flex;
