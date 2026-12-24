@@ -9,6 +9,7 @@
 ├── index.html            课程首页（含十二讲课程地图）
 ├── syllabus.html         教学大纲（目标 / 十二讲一览 / 作业与评分）
 ├── films.html            分讲片单（每讲三部必看 + 华语参照系）
+├── exercises.html        练习册（十二讲参考要点 + 判分表 + 两篇范文）
 ├── glossary.html         术语表（六十余条中英对照）
 ├── reading.html          参考书目（导论 / 专题 / 理论三层）
 ├── lessons/

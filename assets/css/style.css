@@ -528,6 +528,14 @@ td {
 }
 tbody tr:hover td { background: rgba(255, 253, 249, .8); }
 
+/* 四列窄表：首列给固定宽度，避免中文单字逐行折行 */
+.table-scroll { overflow-x: auto; }
+table.rubric { table-layout: fixed; }
+table.rubric th:first-child,
+table.rubric td:first-child { width: 74px; white-space: nowrap; padding-right: 14px; }
+table.rubric th:nth-child(2), table.rubric td:nth-child(2) { width: 27%; }
+table.rubric th:nth-child(3), table.rubric td:nth-child(3) { width: 27%; }
+
 /* 上下篇 */
 .pager {
   display: flex;
