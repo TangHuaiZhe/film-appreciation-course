@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第十一讲 · 拉片实操：逐镜拆解 · 如何看懂一部电影</title>
+<meta name="description" content="镜表的十个字段、三种抽样策略、一次完整案例与四个常见错误：把观影转成可复核的分析。">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="progress"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">FILM</span>
+      <span class="brand-title">如何看懂一部电影</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="topnav">目录</button>
+    <nav class="topnav" id="topnav">
+      <a href="../index.html">课程</a>
+      <a href="../syllabus.html">大纲</a>
+      <a href="../films.html">片单</a>
+      <a href="../glossary.html">术语</a>
+      <a href="../reading.html">书目</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap doc">
+  <aside class="toc">
+    <div class="toc-title">本讲目录</div>
+    <ol>
+      <li><a href="#what">拉片不是复述</a></li>
+      <li><a href="#tools">准备：四个工具</a></li>
+      <li><a href="#fields">镜表的十个字段</a></li>
+      <li><a href="#sampling">抽样：三种切法</a></li>
+      <li><a href="#case">案例：早餐蒙太奇</a></li>
+      <li><a href="#argument">从镜表到论点</a></li>
+      <li><a href="#errors">四个常见错误</a></li>
+      <li><a href="#template">可复制的空表</a></li>
+      <li><a href="#checklist">本讲检查清单</a></li>
+    </ol>
+  </aside>
+
+  <article>
+    <p class="chapter-no">第十一讲 · SHOT BY SHOT</p>
+    <h1>拉片实操：逐镜拆解</h1>
+    <p class="standfirst">前面十讲给了你词汇与框架，这一讲把它们变成一次可交付的动作：把一段影像拆成一张表，再从表里长出一个论点。</p>
+    <div class="meta-line">
+      <span>预计阅读 25 分钟</span>
+      <span>核心工具 3 个</span>
+      <span>练习 1 次（含模板）</span>
+    </div>
+
+    <h2 id="what"><span class="h2num">01</span>拉片不是复述</h2>
+    <p>“拉片”是中文影迷圈的叫法，指的是把影片拆到镜头级别逐一看清。它常被误解成“把剧情按镜头讲一遍”，那只是复述。</p>
+    <p>拉片的产出应该是三样东西：</p>
+    <ol>
+      <li><strong>一张表</strong>：客观、可核对、不含解释。</li>
+      <li><strong>一条曲线</strong>：从表里算出来的节奏、景别分布、机位变化、声音密度。</li>
+      <li><strong>一个判断</strong>：这些数据放在一起，说明了什么。</li>
+    </ol>
+    <p>第一项靠耐心，第二项靠方法，第三项靠你前几讲学到的东西。<strong>没有第一项，后面两项都是想象。</strong></p>
+
+    <h2 id="tools"><span class="h2num">02</span>准备：四个工具</h2>
+    <ul>
+      <li><strong>逐帧播放。</strong>大多数播放器支持单帧前进与时间码显示。剪辑点常常只差两帧，靠正常播放看不出来。</li>
+      <li><strong>一张表。</strong>表格软件或纸笔都行，字段见下节。手机也能做，但屏幕小，容易漏。</li>
+      <li><strong>一个截图位。</strong>关键帧截图另存，命名用“镜号-时间码”，后面写作时直接引用。</li>
+      <li><strong>一份不看画面只听声音的版本。</strong>第七讲的练习在这里复用：先把声音单独过一遍，再合起来看，能发现很多“画面在演、声音在说”的地方。</li>
+    </ul>
+    <p>还有一条经验：<strong>先看三遍再动笔</strong>。第一遍看故事，第二遍看形式（这时你已经知道会发生什么，注意力才腾得出来），第三遍带着具体问题看（比如只盯剪辑点，或只盯声音）。</p>
+
+    <h2 id="fields"><span class="h2num">03</span>镜表的十个字段</h2>
+    <table>
+      <caption>镜表字段（前十项为必备，后两项可选）</caption>
+      <thead><tr><th>字段</th><th>记什么</th><th>常见写法</th></tr></thead>
+      <tbody>
+        <tr><td>1 镜号</td><td>连续编号</td><td>S01、S02……</td></tr>
+        <tr><td>2 时间码</td><td>入点—出点</td><td>00:12:31–00:12:38</td></tr>
+        <tr><td>3 时长</td><td>秒</td><td>7.0 s</td></tr>
+        <tr><td>4 景别</td><td>七级之一</td><td>中近景</td></tr>
+        <tr><td>5 角度</td><td>俯/仰/平/斜</td><td>平视，略仰</td></tr>
+        <tr><td>6 运动</td><td>形式 + 方向</td><td>缓慢后拉</td></tr>
+        <tr><td>7 光学</td><td>广角/标准/长焦；景深</td><td>标准，浅景深</td></tr>
+        <tr><td>8 内容</td><td>只写动作与位置，不写心理</td><td>甲在左前景进食，乙在右后景读报</td></tr>
+        <tr><td>9 声音</td><td>对白/音效/音乐 + 画内外</td><td>画内餐具声；无配乐</td></tr>
+        <tr><td>10 剪辑</td><td>与前一镜的连接方式</td><td>硬切；动作匹配</td></tr>
+        <tr><td>11 光色</td><td>方向、光比、主色</td><td>侧顶光，暖调</td></tr>
+        <tr><td>12 备注</td><td>问题、疑问、待核</td><td>此处是否有叠化？待核</td></tr>
+      </tbody>
+    </table>
+    <p>“内容”这一栏最容易写坏。判断标准很简单：<strong>写完之后，别人能不能据此判断演员的表情是喜是怒</strong>。如果不能，说明你写的是调度而不是情绪，这正是对的。</p>
+
+    <h2 id="sampling"><span class="h2num">04</span>抽样：三种切法</h2>
+    <p>没有人会为了一次作业拉完整部片。你需要抽样，而抽样方式决定了你能得出什么结论。</p>
+    <dl class="concepts">
+      <div class="concept">
+        <dt>时间抽样 <span>Time Sampling</span></dt>
+        <dd>全片每隔若干分钟取一段（如每 10 分钟取 1 分钟）逐镜记录。适合回答“全片风格是否统一”这类问题。</dd>
+      </div>
+      <div class="concept">
+        <dt>场景细读 <span>Sequence Analysis</span></dt>
+        <dd>挑一个完整场景，逐镜全记。适合回答“这场戏如何运作”，是 800 字作业的标准做法。</dd>
+      </div>
+      <div class="concept">
+        <dt>母题追踪 <span>Motif Tracking</span></dt>
+        <dd>只盯一个元素（某个构图、某个声音、某件道具、某个动作），记录它在全片出现的每一次。适合回答“影片如何用重复建立意义”。</dd>
+      </div>
+    </dl>
+    <p>三种切法可以组合，但要先说清主次。最常见的失败是：用一个场景的细读，去论证一个关于全片的结论——这在方法论上是不成立的。</p>
+
+    <h2 id="case"><span class="h2num">05</span>案例：早餐蒙太奇</h2>
+    <div class="film">
+      <div class="film-label">片例 11</div>
+      <div class="film-title">《公民凯恩》Citizen Kane（1941）· 早餐桌段落</div>
+      <p>这是电影史上被分析得最多的段落之一，也是最适合初学者的拉片对象：它只用几个短镜头，就把一段婚姻的九年拍完了。核心机制是<strong>在同一个构图里做微小的、递进的变化</strong>。</p>
+    </div>
+    <table>
+      <caption>示意性镜表（结构按常见版本整理；具体时长与时间码请以你手上的版本核对后填写）</caption>
+      <thead><tr><th>镜</th><th>景别 / 机位</th><th>画面变化</th><th>声音</th><th>它在推进什么</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>双人中景，桌边并坐</td><td>两人靠近，共进早餐，动作亲密</td><td>轻快配乐，低声交谈</td><td>建立常态：婚姻的开始</td></tr>
+        <tr><td>2</td><td>同机位，稍远</td><td>仍并坐，但身体间距略增，交谈变短</td><td>配乐延续，对白减少</td><td>第一次变化：热度下降</td></tr>
+        <tr><td>3</td><td>同机位，再远</td><td>桌子变长，两人分坐两端</td><td>交谈出现停顿</td><td>空间距离＝关系距离</td></tr>
+        <tr><td>4</td><td>同机位，更远</td><td>各自读报，一人读的报纸遮住脸</td><td>只有翻页声</td><td>沟通被媒介替代</td></tr>
+        <tr><td>5</td><td>同机位</td><td>其中一人放下报纸开口，另一人不抬头</td><td>一句短对白，无回应</td><td>冲突显形</td></tr>
+        <tr><td>6</td><td>同机位</td><td>一人起身离席，画面只剩另一人</td><td>音乐重新进入</td><td>段落结束：婚姻的名存实亡</td></tr>
+      </tbody>
+    </table>
+    <p>这张表最重要的不是填得多细，而是它让你看见了<strong>什么没有变</strong>：机位几乎不变。于是整个段落的修辞就清楚了——它把“时间的流逝”交给了画面内部的变化，而不是交给剪辑。<strong>观众看到的不是六场戏，而是同一场戏的六次衰变。</strong></p>
+    <p>从这张表能长出的论点有好几个层次：</p>
+    <ul>
+      <li>形式层：固定机位＋递增的空间距离，把情感变化转译为可测量的物理变化。</li>
+      <li>叙事层：九年被压缩进不足两分钟，省略掉的是“为什么变”，保留的是“变成了什么”。</li>
+      <li>主题层：如果全片的母题是“一个人如何被自己的权力隔绝”，那么这个段落就是它的微缩模型——桌子越长，人越远。</li>
+    </ul>
+    <p>三个层次都对，但一篇 800 字的作业只能写一个。选形式层最稳，因为它完全建立在你自己的表上。</p>
+
+    <h2 id="argument"><span class="h2num">06</span>从镜表到论点</h2>
+    <p>看表找论点，有一个非常有效的口诀：<strong>找“重复中的变化”</strong>。</p>
+    <ul>
+      <li>重复的是什么？（机位、构图、音乐、动作、道具）</li>
+      <li>变化的是什么？（距离、时长、音量、颜色、谁在场）</li>
+      <li>变化发生在第几次？（第一次是建立，第三次才是模式，最后一次是转折）</li>
+    </ul>
+    <p>把这三问答完，论点基本上就自动出现了。它的标准句式是：<strong>“影片反复使用 X，但在 Y 处改变为 Z，从而使 A 变成 B。”</strong>能填完这个句子，且每一格都有表里的证据，论点就成立。</p>
+    <p>反过来，如果一个论点填不进这个句子，它多半是一句感想。</p>
+
+    <h2 id="errors"><span class="h2num">07</span>四个常见错误</h2>
+    <ol>
+      <li><strong>只描述，不分析。</strong>整篇都是“镜头推近，他抬头，然后切到窗外”。这是场记，不是影评。检验方法：把每段的最后一句删掉，如果文章还完整，说明你本来就没在分析。</li>
+      <li><strong>用意图代替证据。</strong>“导演想表现孤独。”——你无法核实。改写成“画面里只有他一个人，且背景被虚化到无法辨认，这使得他失去了与环境的关系”，然后让读者自己得出孤独。</li>
+      <li><strong>忽略声音。</strong>九成的学生作业只写画面。至少用一栏专门记声音，你会发现很多场戏的意义是声音给的。</li>
+      <li><strong>样本与结论不匹配。</strong>看了一场戏，却下全片的判断。要么扩大样本，要么把结论收回到场景层面。</li>
+    </ol>
+
+    <h2 id="template"><span class="h2num">08</span>可复制的空表</h2>
+    <p>把下面这块复制到表格软件里，就是你的拉片工作台。建议把“内容”列写窄一点，逼自己只写动作。</p>
+    <table>
+      <thead><tr><th>镜号</th><th>时间码</th><th>时长</th><th>景别</th><th>角度</th><th>运动</th><th>光学/景深</th><th>内容（动作与位置）</th><th>声音</th><th>剪辑方式</th></tr></thead>
+      <tbody>
+        <tr><td>S01</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>S02</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>S03</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>S04</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>S05</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <div class="exercise">
+      <span class="ex-label">练习 11 · 完整镜表</span>
+      <h3>十二镜以上，加一条曲线</h3>
+      <p>选一段 2–4 分钟的戏，完成：</p>
+      <ul>
+        <li>一份不少于 12 行的完整镜表（十个字段全填）。</li>
+        <li>两条曲线：景别松紧（大远景＝1 到特写＝7）与镜头时长。</li>
+        <li>一句“重复中的变化”式论点。</li>
+      </ul>
+      <p>写完后把镜表给别人看，只问一个问题：<strong>你能从这张表看出这场戏的情绪走向吗</strong>？能，说明表做对了；不能，说明你的字段填得太粗。</p>
+    </div>
+
+    <h2 id="checklist"><span class="h2num">09</span>本讲检查清单</h2>
+    <ul>
+      <li>能说出镜表的十个必备字段，并解释“内容”栏为什么不能写心理。</li>
+      <li>能区分时间抽样、场景细读、母题追踪，并说出各自能支撑什么结论。</li>
+      <li>能用“重复中的变化”句式写出一个带证据的论点。</li>
+      <li>能识别自己文章里的“场记式写作”并删掉它。</li>
+    </ul>
+
+    <div class="pager">
+      <a class="prev" href="10-theory-toolkit.html"><span class="dir">上一讲</span>批评理论工具箱</a>
+      <a class="next" href="12-writing-criticism.html"><span class="dir">下一讲</span>影评写作：从笔记到论文</a>
+    </div>
+  </article>
+</div>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-title">如何看懂一部电影</div>
+      <div>第十一讲 · 拉片实操：逐镜拆解</div>
+    </div>
+    <div>
+      <div class="foot-title">本讲配套</div>
+      <div><a href="../glossary.html">术语表</a> · <a href="../films.html">片单</a> · <a href="../reading.html">参考书目</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
