@@ -46,20 +46,28 @@ python3 -m http.server 8000
 
 ## 部署到 GitHub Pages
 
+本仓库已经配置好 `.github/workflows/pages.yml`：每次推送到 `main` 会自动构建并发布到 GitHub Pages，**不需要 gh-pages 分支，也不需要手动上传**。
+
+首次使用需要打开一次开关（GitHub 的权限限制，必须由仓库所有者操作）：
+
+1. 打开 `https://github.com/<你的用户名>/film-appreciation-course/settings/pages`
+2. *Build and deployment → Source* 选择 **GitHub Actions**
+3. 回到 *Actions* 页面，重跑一次 `Deploy course site to GitHub Pages`（或随便再推一次提交）
+
+之后站点地址是 `https://<你的用户名>.github.io/film-appreciation-course/`。
+
+> 工作流里的 `actions/configure-pages` 带 `enablement: true`，在有管理员权限的令牌下可以自动开启 Pages；用默认的 `GITHUB_TOKEN` 通常会因权限不足失败，因此第 1 步的手动开关不可避免。
+
+### 本地首次推送（如果需要重建仓库）
+
 ```bash
 cd film-appreciation-course
 git init -b main
 git add .
 git commit -m "课程初版：十二讲 + 片单 + 术语表 + 书目"
-
-# 在 GitHub 上新建同名空仓库后：
 git remote add origin git@github.com:<你的用户名>/film-appreciation-course.git
 git push -u origin main
 ```
-
-推送完成后，进入仓库 **Settings → Pages**，把 *Source* 设为 **Deploy from a branch**，分支选 `main`、目录选 `/ (root)`，保存。一两分钟后站点在 `https://<你的用户名>.github.io/film-appreciation-course/` 上线。
-
-如果想让仓库根路径直接可用（`https://<你的用户名>.github.io/`），把仓库命名为 `<你的用户名>.github.io` 即可。
 
 ## 内容约定
 
